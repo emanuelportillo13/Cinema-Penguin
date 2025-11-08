@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cinema Penguin</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="logo">Cinema <span>Penguin</span></h1>
+    <p class="tag">Tutorial 8 • Multimedia • Audio • Video • Tracks • Transitions • Animations</p>
+  </header>
+
+  <main>
+    <section class="feature" id="audio">
+      <h2>Overture (Audio Demo)</h2>
+      <audio id="overture" controls preload="metadata">
+        <source src="media/cp_overture.m4a" type="audio/mp4" />
+        <source src="media/cp_overture.mp3" type="audio/mpeg" />
+        <source src="media/cp_overture.ogg" type="audio/ogg" />
+        <source src="media/cp_overture.wav" type="audio/wav" />
+        <!-- Plug-in fallback (old browsers): -->
+        <embed src="media/cp_overture.mp3" type="audio/mpeg" width="250" height="40" controller="yes" autoplay="no" />
+        Your browser does not support the HTML5 audio element.
+      </audio>
+      <div class="note">Multiple sources provided; browser will pick what it supports. Includes <code>&lt;embed&gt;</code> fallback as in the tutorial.</div>
+    </section>
+
+    <section class="trailer" id="video">
+      <h2>Official Trailer (Video + Captions)</h2>
+      <video id="trailer" controls preload="metadata" poster="assets/cp_poster.png">
+        <source src="media/cp_trailer.mp4" type="video/mp4" />
+        <source src="media/cp_trailer.webm" type="video/webm" />
+        <track kind="captions" src="media/cp_captions.vtt" srclang="en" label="English" default>
+        Sorry, your browser can’t play the video. Please upgrade to a modern browser.
+      </video>
+      <div class="fallback">
+        If the video doesn't play, replace <code>media/cp_trailer.mp4</code> and <code>media/cp_trailer.webm</code> with the tutorial files.
+      </div>
+      <div class="controls">
+        <button id="playBtn" class="btn">Play/Pause</button>
+        <button id="muteBtn" class="btn">Mute/Unmute</button>
+        <button id="loopBtn" class="btn">Toggle Loop</button>
+      </div>
+    </section>
+
+    <section class="plugins" id="plugin">
+      <h2>Plug‑In Example (<code>&lt;object&gt;</code> + <code>&lt;param&gt;</code>)</h2>
+      <p class="note">Legacy example to mirror the slides. Modern sites should avoid Flash.</p>
+      <object data="media/legacy-player.swf" type="application/x-shockwave-flash" width="320" height="180">
+        <param name="movie" value="media/legacy-player.swf" />
+        <param name="wmode" value="transparent" />
+        <p>Your browser does not support this plug‑in. (Shown here for the tutorial only.)</p>
+      </object>
+    </section>
+
+    <section class="youtube" id="youtube">
+      <h2>Embedded YouTube (Inline Frame)</h2>
+      <iframe width="560" height="315"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              frameborder="0" allowfullscreen
+              title="YouTube player"></iframe>
+      <p class="note">Replace the <code>src</code> with your chosen YouTube link per the tutorial.</p>
+    </section>
+
+    <section class="gallery" id="transitions">
+      <h2>Hover Cards (Transitions)</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Showtimes</h3>
+          <p>Hover me—background transitions over 0.6s.</p>
+        </article>
+        <article class="card alt">
+          <h3>Snacks</h3>
+          <p>Ease-in-out timing and 150ms delay.</p>
+        </article>
+        <article class="card pulse">
+          <h3>Members</h3>
+          <p>Keyframe pulse animation, infinite loop.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Cinema Penguin — Student Project</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
